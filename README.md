@@ -1,4 +1,4 @@
-# Breachwright
+# Breachwright: a web security lab with attacks and fixes
 
 A small web security lab. Two deliberately weak apps are broken into, then fixed, and tests prove that the same attack no longer works.
 
